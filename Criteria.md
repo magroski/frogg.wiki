@@ -17,6 +17,8 @@ class ModelCriteria extends Frogg\Model\Criteria
 
 ```php
 $result = Model::query()->ofUser(1)->where('x' > 'y')->execute();
+
+$firstItem = Model::query()->criteria()->findFirstById($id);
 ```
 
 #### Global Criteria usage example:
